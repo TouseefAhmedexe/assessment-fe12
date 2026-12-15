@@ -1,0 +1,31 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "123-456-7890",
+      "website": "alice.dev",
+      "company": { "name": "Acme Corp" },
+      "address": { "street": "123 Main St", "city": "New York" }
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "phone": "987-654-3210",
+      "website": "bobsmith.io",
+      "company": { "name": "Globex" },
+      "address": { "street": "456 Oak Ave", "city": "Chicago" }
+    },
+    {
+      "id": 3,
+      "name": "Carol White",
+      "email": "carol@example.com",
+      "phone": "555-000-1111",
+      "website": "carolw.com",
+      "company": { "name": "Initech" },
+      "address": { "street": "789 Pine Rd", "city": "Houston" }
+    }
+  ]
+}
